@@ -16,7 +16,7 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - run: unzip -o CUP-VISION-AI-review2.zip
+      - run: unzip -o CUP-VISION-AI-fixed-prediction.zip
 
       - run: gradle -p CUP-VISION-AI assembleDebug --no-daemon
 
